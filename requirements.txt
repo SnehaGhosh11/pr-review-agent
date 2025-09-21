@@ -1,0 +1,5 @@
+gitpython
+requests
+pygments
+flake8
+openai
